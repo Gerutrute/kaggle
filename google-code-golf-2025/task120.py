@@ -1,0 +1,1 @@
+def p(g):R=len(g);C=len(g[0]);return [[8 if 0<i<R-1 and 0<j<C-1 and (v:=g[i][j]) and g[i-1][j]==v==g[i+1][j]==g[i][j-1]==g[i][j+1] else g[i][j]for j in range(C)]for i in range(R)]
